@@ -1,0 +1,32 @@
+{
+  "window_minutes": 10,
+  "rules": {
+    "brute_force": {
+      "enabled": true,
+      "threshold": 5,
+      "severity": "medium"
+    },
+    "password_spray": {
+      "enabled": true,
+      "distinct_users": 5,
+      "max_failures_per_user": 3,
+      "severity": "high"
+    },
+    "compromise": {
+      "enabled": true,
+      "threshold": 3,
+      "severity": "critical"
+    },
+    "blocked_source": {
+      "enabled": true,
+      "networks": ["203.0.113.0/24", "2001:db8:bad::/48"],
+      "severity": "high"
+    },
+    "unusual_hour": {
+      "enabled": true,
+      "start_hour": 0,
+      "end_hour": 5,
+      "severity": "low"
+    }
+  }
+}
